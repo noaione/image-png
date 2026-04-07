@@ -46,6 +46,7 @@ unstable = ["crc32fast/nightly"]
 # this enables zlib-rs and introduces some unsafe code to all other crates
 # that rely on flate2, including the decoding codepaths.
 zlib-rs = ["flate2/zlib-rs"]
+zlib-ng = ["flate2/zlib-ng"]
 benchmarks = []
 
 [lints.rust]
